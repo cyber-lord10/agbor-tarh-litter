@@ -33,7 +33,7 @@ const RiskForm = ({ onSubmit }) => {
         <select
           value={month}
           onChange={(e) => setMonth(e.target.value)}
-          className="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-green-500"
+          className="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-red-500"
         >
           <option value="">Select Month</option>
           {[
@@ -63,7 +63,7 @@ const RiskForm = ({ onSubmit }) => {
           type="number"
           value={latitude}
           onChange={(e) => setLatitude(e.target.value)}
-          className="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-green-500"
+          className="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-red-500"
           step="any"
         />
       </div>
@@ -74,14 +74,14 @@ const RiskForm = ({ onSubmit }) => {
           type="number"
           value={longitude}
           onChange={(e) => setLongitude(e.target.value)}
-          className="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-green-500"
+          className="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-red-500"
           step="any"
         />
       </div>
 
       <button
         type="submit"
-        className="w-full bg-green-600 text-white p-2 rounded-lg hover:bg-green-700 transition duration-200"
+        className="w-full bg-red-600 text-white p-2 rounded-lg hover:bg-red-700 transition duration-200"
       >
         Predict Risk
       </button>
