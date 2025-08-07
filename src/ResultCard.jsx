@@ -3,9 +3,9 @@ import { CheckCircle, AlertCircle, Flame } from "lucide-react";
 
 const RiskBadge = ({ risk }) => {
   const colors = {
-    Low: "text-green-600 bg-green-100",
-    Medium: "text-yellow-600 bg-yellow-100",
-    High: "text-red-600 bg-red-100",
+    Low: "text-green-700 bg-white border-2 border-green-700",
+    Medium: "text-red-600 bg-red-50 border-2 border-red-600",
+    High: "text-white bg-red-600 border-2 border-red-600",
   };
 
   const icons = {
@@ -30,8 +30,8 @@ const ResultCard = ({ result }) => {
   const { month, latitude, longitude, prediction } = result;
 
   return (
-    <div className="mt-8 max-w-xl mx-auto bg-white p-6 rounded-2xl shadow-md">
-      <h2 className="text-xl font-bold text-gray-700 mb-4 text-center">
+    <div className="mt-8 max-w-xl mx-auto bg-white p-6 rounded-2xl shadow-md border border-red-100">
+      <h2 className="text-xl font-bold text-red-700 mb-4 text-center">
         📊 Prediction Result
       </h2>
 
@@ -45,7 +45,7 @@ const ResultCard = ({ result }) => {
       </div>
 
       <div className="mt-4 text-center">
-        <p className="text-md text-gray-700 mb-2">Predicted Risk Level:</p>
+        <p className="text-md text-red-700 mb-2">Predicted Risk Level:</p>
         <RiskBadge risk={prediction} />
       </div>
     </div>
@@ -53,4 +53,3 @@ const ResultCard = ({ result }) => {
 };
 
 export default ResultCard;
-s
